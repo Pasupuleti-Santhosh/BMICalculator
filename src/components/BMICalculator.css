@@ -1,0 +1,112 @@
+body {
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(212, 172, 13);
+    ;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.bmi-container h2 {
+    text-align: center;
+}
+
+.bmi-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    border: 3px solid rgb(241, 196, 15);
+    box-shadow: 0 10px 30px rgba(241, 196, 15, 0.15);
+}
+
+.bmi-container label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: rgb(44, 62, 80);
+    font-size: 14px;
+}
+
+.bmi-container input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid rgb(224, 224, 224);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.bmi-container input:focus {
+    border-color: rgb(241, 196, 15);
+    outline: none;
+    box-shadow: 0 0 8px rgba(241, 196, 15, 0.2);
+}
+
+.bmi-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(241, 196, 15);
+    color: rgb(44, 62, 80);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.bmi-container button:hover {
+    background-color: rgb(212, 172, 13);
+}
+
+.bmi-container button:active {
+    transform: scale(0.98);
+}
+
+.result-box {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: rgb(254, 249, 231);
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid rgb(241, 196, 15);
+}
+
+.result-box h2 {
+    margin: 0 0 8px 0;
+    color: rgb(44, 62, 80);
+    font-size: 22px;
+}
+
+.result-box h3 {
+    margin: 0;
+    color: rgb(85, 85, 85);
+    font-size: 18px;
+}
+
+@media (max-width : 480px) {
+    .bmi-container {
+        margin: 20px 15px;
+        padding: 25px 20px;
+        width: calc(100% - 30px);
+    }
+
+    .bmi-container h2 {
+        font-size: 24px;
+    }
+
+    .result-box h2 {
+        font-size: 18px;
+    }
+
+    .result-box h3 {
+        font-size: 15px;
+    }
+
+}
